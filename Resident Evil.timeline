@@ -1,0 +1,4031 @@
+{
+ "format": 4,
+ "name": "Resident Evil",
+ "calendar": {
+  "mode": "real",
+  "unit": "Year",
+  "after": "",
+  "before": "before",
+  "days": 360,
+  "months": []
+ },
+ "branches": [
+  {
+   "name": "Main story",
+   "color": "#21506F",
+   "parent": null,
+   "start": null,
+   "start_prec": "year",
+   "ending": "open",
+   "joined": [],
+   "replaces": false,
+   "end": null,
+   "end_prec": "year",
+   "merge_into": null,
+   "side": "auto",
+   "timeless": false,
+   "notes": "The story of the main games in the order it happens, using the original versions of Resident Evil 2, 3 and 4. The spin-offs that fit around them are here too.",
+   "id": "bc7553abe0"
+  },
+  {
+   "name": "The remakes",
+   "color": "#C4412F",
+   "parent": "bc7553abe0",
+   "start": 10497,
+   "start_prec": "day",
+   "ending": "merges",
+   "joined": [],
+   "replaces": false,
+   "end": 12784.0,
+   "end_prec": "year",
+   "merge_into": "bc7553abe0",
+   "side": "below",
+   "timeless": false,
+   "notes": "Capcom's remakes of 2, 3 and 4 retell the same events with real differences, so they get their own line. It rejoins the main story after Resident Evil 4 because both versions lead to the same later games. That join is a choice made for this map, not something Capcom has spelled out.\n\nThe 2002 remake of the first game is on the main line, because Zero was made to lead into it.",
+   "id": "32d96e876e"
+  },
+  {
+   "name": "Operation Raccoon City",
+   "color": "#C98A12",
+   "parent": "bc7553abe0",
+   "start": 10497,
+   "start_prec": "day",
+   "ending": "stops",
+   "joined": [],
+   "replaces": false,
+   "end": 10504.0,
+   "end_prec": "month",
+   "merge_into": null,
+   "side": "above",
+   "timeless": false,
+   "notes": "A what-if version of the outbreak, played from the side of Umbrella's clean-up squad.",
+   "id": "ba76ae0d7e"
+  },
+  {
+   "name": "Resistance",
+   "color": "#74508F",
+   "parent": "bc7553abe0",
+   "start": 10470.0,
+   "start_prec": "month",
+   "ending": "stops",
+   "joined": [],
+   "replaces": false,
+   "end": 10504.0,
+   "end_prec": "month",
+   "merge_into": null,
+   "side": "above",
+   "timeless": false,
+   "notes": "The multiplayer game bundled with the Resident Evil 3 remake. Capcom says it isn't canon.",
+   "id": "78ec41bfa7"
+  },
+  {
+   "name": "Survival Unit",
+   "color": "#1B8A94",
+   "parent": "bc7553abe0",
+   "start": 10470.0,
+   "start_prec": "month",
+   "ending": "stops",
+   "joined": [],
+   "replaces": false,
+   "end": 10531.0,
+   "end_prec": "month",
+   "merge_into": null,
+   "side": "below",
+   "timeless": false,
+   "notes": "The mobile strategy game takes place in a parallel world that runs alongside Resident Evil 2 and 3.",
+   "id": "1514a07fbe"
+  },
+  {
+   "name": "Gaiden",
+   "color": "#6C6A3A",
+   "parent": "bc7553abe0",
+   "start": 11323.0,
+   "start_prec": "year",
+   "ending": "stops",
+   "joined": [],
+   "replaces": false,
+   "end": 11688.0,
+   "end_prec": "year",
+   "merge_into": null,
+   "side": "above",
+   "timeless": false,
+   "notes": "A Game Boy Color story that the later games ignore. It doesn't give a date, so its place here is a guess.",
+   "id": "2af525c42f"
+  },
+  {
+   "name": "Revelations 2: bad ending",
+   "color": "#A8486C",
+   "parent": "bc7553abe0",
+   "start": 15035.0,
+   "start_prec": "year",
+   "ending": "stops",
+   "joined": [],
+   "replaces": false,
+   "end": 15340.0,
+   "end_prec": "year",
+   "merge_into": null,
+   "side": "below",
+   "timeless": false,
+   "notes": "What happens if Moira never gets past her fear of guns.",
+   "id": "02e8b309bc"
+  },
+  {
+   "name": "Resident Evil 7: Ethan cures Zoe",
+   "color": "#2F7D59",
+   "parent": "bc7553abe0",
+   "start": 17366.0,
+   "start_prec": "month",
+   "ending": "stops",
+   "joined": [],
+   "replaces": false,
+   "end": 17532.0,
+   "end_prec": "year",
+   "merge_into": null,
+   "side": "above",
+   "timeless": false,
+   "notes": "The other choice on the dock. Village follows the version where Ethan cures Mia.",
+   "id": "69eb68a7d7"
+  },
+  {
+   "name": "Requiem: Elpis destroyed",
+   "color": "#C98A12",
+   "parent": "bc7553abe0",
+   "start": 20733.5,
+   "start_prec": "month",
+   "ending": "stops",
+   "joined": [],
+   "replaces": false,
+   "end": 20819.0,
+   "end_prec": "year",
+   "merge_into": null,
+   "side": "below",
+   "timeless": false,
+   "notes": "The bad ending of Requiem. Reviewers call the other one the true ending. Capcom hasn't been quoted on it in anything checked for this map.",
+   "id": "d6474a0ae6"
+  },
+  {
+   "name": "Real world: release dates",
+   "color": "#6C6A3A",
+   "parent": null,
+   "start": 9496.0,
+   "start_prec": "year",
+   "ending": "open",
+   "joined": [],
+   "replaces": false,
+   "end": null,
+   "end_prec": "year",
+   "merge_into": null,
+   "side": "auto",
+   "timeless": false,
+   "notes": "When each game came out, on the same dates as the story. The date is the first release anywhere, which was often Japan. Ports and HD versions are left out, and phone games have a line of their own.",
+   "id": "e9dc640078"
+  },
+  {
+   "name": "Real world: mobile releases",
+   "color": "#1B8A94",
+   "parent": null,
+   "start": 11323.0,
+   "start_prec": "year",
+   "ending": "open",
+   "joined": [],
+   "replaces": false,
+   "end": null,
+   "end_prec": "year",
+   "merge_into": null,
+   "side": "auto",
+   "timeless": false,
+   "notes": "Phone games, many of them released only in Japan. Where only the year is known, the position within the year means nothing.",
+   "id": "f98acfcc03"
+  }
+ ],
+ "events": [
+  {
+   "title": "Miranda Loses Her Daughter",
+   "branch": "bc7553abe0",
+   "time": -18628.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "The village, Eastern Europe",
+   "chapter": "Before Umbrella",
+   "tags": [
+    "Resident Evil Village",
+    "not fact-checked"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil Village\n\nMiranda's daughter Eva dies of the Spanish flu. In her grief Miranda finds the black mould under the village, and it gives her a reason to go on. Everything she does for the next hundred years is an attempt to bring Eva back.",
+   "id": "d3a9a0145b"
+  },
+  {
+   "title": "Spencer Studies Under Miranda",
+   "branch": "bc7553abe0",
+   "time": -6940.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "The village, Eastern Europe",
+   "chapter": "Before Umbrella",
+   "tags": [
+    "Resident Evil Village",
+    "not fact-checked"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil Village\n\nA young Oswell Spencer gets lost in the mountains and Miranda takes him in. He learns from her, then leaves to look for his own way of changing people. The symbol he sees in the village becomes Umbrella's logo.\n\nSources disagree between 1951 and 1952.",
+   "id": "940cbba8df"
+  },
+  {
+   "title": "Umbrella Is Founded",
+   "branch": "bc7553abe0",
+   "time": -731.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "",
+   "chapter": "The Umbrella Years",
+   "tags": [
+    "Resident Evil Zero",
+    "Resident Evil 5"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil Zero\nResident Evil 5\n\nSpencer, James Marcus and Edward Ashford have discovered the Progenitor virus, and they start a drug company to hide what they're doing with it. The medicine is real. So is everything else.",
+   "id": "cad3f9c3b0"
+  },
+  {
+   "title": "Wesker and Birkin Arrive at the Arklay Lab",
+   "branch": "bc7553abe0",
+   "time": 2922.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "Spencer Mansion, Arklay Mountains",
+   "chapter": "The Umbrella Years",
+   "tags": [
+    "Resident Evil",
+    "The Umbrella Chronicles",
+    "not fact-checked"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil\nThe Umbrella Chronicles\n\nTwo very young researchers are sent to the laboratory under Spencer's mansion. Marcus has already created the t-Virus from Progenitor and leeches, and their job is to make a weapon out of it.",
+   "id": "80b21bb291"
+  },
+  {
+   "title": "Alexia Ashford Goes to Sleep",
+   "branch": "bc7553abe0",
+   "time": 4748.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "Antarctica",
+   "chapter": "The Umbrella Years",
+   "tags": [
+    "Code: Veronica",
+    "not fact-checked"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nCode: Veronica\n\nAlexia tests her T-Veronica virus on her own father and it turns him into a monster. She decides the body needs time to adapt, freezes herself, and leaves her twin Alfred to guard her for fifteen years.",
+   "id": "0bf93b2663"
+  },
+  {
+   "title": "Marcus Is Assassinated",
+   "branch": "bc7553abe0",
+   "time": 6574.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Umbrella training facility",
+   "chapter": "The Umbrella Years",
+   "tags": [
+    "Resident Evil Zero"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil Zero\n\nSpencer wants Marcus out of the way and his research in other hands. Wesker and Birkin do it. The body is thrown out with his leeches, which turns out to be a mistake that takes ten years to show.",
+   "id": "a57a967f0d"
+  },
+  {
+   "title": "Birkin Begins Work on the G-virus",
+   "branch": "bc7553abe0",
+   "time": 6774.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "Spencer Mansion, Arklay Mountains",
+   "chapter": "The Umbrella Years",
+   "tags": [
+    "Resident Evil 2",
+    "not fact-checked"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil 2\n\nBirkin finds something new in Lisa Trevor, who has been a test subject at the mansion longer than anyone. It becomes the G-virus and the rest of his life.",
+   "id": "ab6ae472da"
+  },
+  {
+   "title": "The t-Virus Leaks at the Mansion",
+   "branch": "bc7553abe0",
+   "time": 10357,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "Spencer Mansion, Arklay Mountains",
+   "chapter": "Raccoon City",
+   "tags": [
+    "Resident Evil",
+    "not fact-checked"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil\n\nAn accident lets the virus loose in the lab under the mansion. The staff are infected, the dogs get out, and hikers start to die in the mountains.",
+   "id": "26e2289e11"
+  },
+  {
+   "title": "The Ecliptic Express",
+   "branch": "bc7553abe0",
+   "time": 10430,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Arklay Mountains",
+   "chapter": "Raccoon City",
+   "tags": [
+    "Resident Evil Zero"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil Zero\n\nThe S.T.A.R.S. Bravo Team is sent to look into the murders and its helicopter comes down in the forest. Rebecca Chambers finds a stopped train full of the dead, and Billy Coen, a convicted man in handcuffs. They follow the leeches to Marcus's old training facility and destroy what has taken his shape. Rebecca reports Billy dead and lets him go.",
+   "id": "33a5f03c60"
+  },
+  {
+   "title": "The Mansion Incident",
+   "branch": "bc7553abe0",
+   "time": 10431,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Spencer Mansion, Arklay Mountains",
+   "chapter": "Raccoon City",
+   "tags": [
+    "Resident Evil"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil\n\nAlpha Team goes in after Bravo Team and is chased into a mansion that should be empty. Their captain, Wesker, has brought them there as test subjects for Umbrella's weapons. The Tyrant he wakes up runs him through. Chris, Jill, Barry and Rebecca get out before the house blows up.\n\nFUN FACT:\nYou play as either Chris or Jill, and who lives depends on what you do. The later games go with a version where all four survive.",
+   "id": "2907a96d99"
+  },
+  {
+   "title": "Birkin Injects Himself with the G-virus",
+   "branch": "bc7553abe0",
+   "time": 10491,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Umbrella lab under Raccoon City",
+   "chapter": "Raccoon City",
+   "tags": [
+    "Resident Evil 2",
+    "not fact-checked"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil 2\n\nUmbrella sends HUNK's team to take the G-virus by force. Birkin is shot, and he uses the last sample on himself. What he becomes kills nearly all of them, and the rats carry the t-Virus into the city's water.",
+   "id": "171355785c"
+  },
+  {
+   "title": "Eight Strangers Run from J's Bar",
+   "branch": "bc7553abe0",
+   "time": 10493,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "Raccoon City",
+   "chapter": "Raccoon City",
+   "tags": [
+    "Resident Evil Outbreak",
+    "Resident Evil Outbreak: File #2",
+    "not fact-checked"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil Outbreak\n\nThe dead reach a small bar downtown. Eight ordinary people, including a policeman, a surgeon and a reporter, have to get out of the city with nobody coming to help. Outbreak and Outbreak File #2 follow them through the last days, and their scenarios aren't told in order.",
+   "id": "e4c3ce8128"
+  },
+  {
+   "title": "Nemesis Hunts Jill",
+   "branch": "bc7553abe0",
+   "time": 10497,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Raccoon City",
+   "chapter": "Raccoon City",
+   "tags": [
+    "Resident Evil 3: Nemesis"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil 3: Nemesis\n\nJill tries to leave a city that has already fallen. Umbrella has sent something to kill every last member of S.T.A.R.S., and it gets Brad Vickers in front of her. She joins up with Carlos Oliveira, one of Umbrella's own mercenaries. Nemesis infects her, and she loses the next few days.",
+   "id": "aca7dc9b92"
+  },
+  {
+   "title": "Leon's First Day",
+   "branch": "bc7553abe0",
+   "time": 10498,
+   "prec": "day",
+   "until": 10499,
+   "until_prec": "day",
+   "owner": null,
+   "key": true,
+   "place": "Raccoon City",
+   "chapter": "Raccoon City",
+   "tags": [
+    "Resident Evil 2"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil 2\n\nLeon Kennedy arrives for his first shift and Claire Redfield arrives looking for Chris. They're separated within minutes. Leon meets Ada Wong, who isn't who she says she is. Claire finds Sherry Birkin, whose father is now the thing hunting her. They escape by train as the lab destroys itself.",
+   "id": "6d3317a4d3"
+  },
+  {
+   "title": "HUNK Gets Out with the Sample",
+   "branch": "bc7553abe0",
+   "time": 10498.5,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "Raccoon City",
+   "chapter": "Raccoon City",
+   "tags": [
+    "Resident Evil 2"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil 2\n\nThe only survivor of the team sent to rob Birkin wakes up in the sewers with a G-virus sample and fights his way to the police station roof.\n\nPLAY MODE:\nThe 4th Survivor",
+   "id": "06440c44cc"
+  },
+  {
+   "title": "Raccoon City Is Destroyed",
+   "branch": "bc7553abe0",
+   "time": 10500,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Raccoon City",
+   "chapter": "Raccoon City",
+   "tags": [
+    "Resident Evil 3: Nemesis"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil 3: Nemesis\n\nCarlos has found a vaccine and Jill wakes up in time to finish Nemesis with a rail cannon. They're in the air when the government's missile arrives. At sunrise there is no more Raccoon City.\n\nFUN FACT:\nResident Evil 3 has several endings. In one of them it's Barry who comes back for Jill.",
+   "id": "8b5956d519"
+  },
+  {
+   "title": "Ark Thompson Wakes Up on Sheena Island",
+   "branch": "bc7553abe0",
+   "time": 10531.0,
+   "prec": "month",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "Sheena Island",
+   "chapter": "The Fall of Umbrella",
+   "tags": [
+    "Resident Evil Survivor"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil Survivor\n\nLeon asks a friend, Ark Thompson, to look into an Umbrella town. Ark crashes there, loses his memory, and is told by everyone that he's the man in charge. He gets two children out before the island goes up.",
+   "id": "37588963cb"
+  },
+  {
+   "title": "Claire Is Taken to Rockfort Island",
+   "branch": "bc7553abe0",
+   "time": 10561.0,
+   "prec": "month",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Rockfort Island",
+   "chapter": "The Fall of Umbrella",
+   "tags": [
+    "Code: Veronica",
+    "The Darkside Chronicles"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nCode: Veronica\nThe Darkside Chronicles\n\nClaire breaks into an Umbrella site in Paris to find Chris and is shipped to a prison island instead. An attack sets the t-Virus loose there. She escapes with Steve Burnside, and Alfred Ashford locks their plane on course for Antarctica.",
+   "id": "be281b7b01"
+  },
+  {
+   "title": "Alexia Wakes Up",
+   "branch": "bc7553abe0",
+   "time": 10588.0,
+   "prec": "month",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Antarctica",
+   "chapter": "The Fall of Umbrella",
+   "tags": [
+    "Code: Veronica",
+    "The Darkside Chronicles"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nCode: Veronica\nThe Darkside Chronicles\n\nAlfred dies as his sister opens her eyes. Alexia turns Steve into a monster, and he turns on her to save Claire. Chris arrives to bring his sister home, finds Wesker alive and no longer human, and has to burn Alexia down with a linear launcher.\n\nFUN FACT:\nA remake, Resident Evil Veronica, is due in 2027.",
+   "id": "ce043d0ad4"
+  },
+  {
+   "title": "The Hijacking of the Spencer Rain",
+   "branch": "bc7553abe0",
+   "time": 11931.0,
+   "prec": "month",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "Atlantic Ocean",
+   "chapter": "The Fall of Umbrella",
+   "tags": [
+    "Resident Evil: Dead Aim"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil: Dead Aim\n\nA fired Umbrella researcher, Morpheus Duvall, steals the t-Virus, takes over a cruise liner and demands five billion dollars. An American agent and a Chinese agent end up saving each other while their governments refuse to talk.",
+   "id": "f73dfa6cbd"
+  },
+  {
+   "title": "Operation Javier",
+   "branch": "bc7553abe0",
+   "time": 11968.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "South America",
+   "chapter": "The Fall of Umbrella",
+   "tags": [
+    "The Darkside Chronicles"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nThe Darkside Chronicles\n\nLeon and Jack Krauser go into South America after a drug lord with ties to Umbrella. Javier Hidalgo has been keeping his daughter Manuela alive with the T-Veronica virus and other girls' organs. Krauser's arm is ruined, and it ends his career. That's what sends him looking for a different kind of power.",
+   "id": "fd88375354"
+  },
+  {
+   "title": "The Last Umbrella Facility Falls",
+   "branch": "bc7553abe0",
+   "time": 12084.0,
+   "prec": "month",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Russia",
+   "chapter": "The Fall of Umbrella",
+   "tags": [
+    "The Umbrella Chronicles"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nThe Umbrella Chronicles\n\nChris and Jill help raid Umbrella's last stronghold and destroy its newest weapon, T-ALOS. Wesker is there too, on his own business. He kills Sergei Vladimir and leaves with Umbrella's data. The company doesn't survive the trials that follow.",
+   "id": "f50fb49618"
+  },
+  {
+   "title": "Leon Goes to Spain for the President's Daughter",
+   "branch": "bc7553abe0",
+   "time": 12678.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Rural Spain",
+   "chapter": "Bioterror Goes Global",
+   "tags": [
+    "Resident Evil 4"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil 4\n\nLeon is sent to a village where the people aren't zombies, and that's worse. A cult has taken Ashley Graham and put a parasite in both of them. Saddler kills Luis Serra, who was trying to help. Krauser turns up alive and on Wesker's payroll. Ada throws Leon the rocket launcher and takes the sample.",
+   "id": "0661c3af66"
+  },
+  {
+   "title": "Terragrigia Burns",
+   "branch": "bc7553abe0",
+   "time": 12748.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "Terragrigia, Mediterranean Sea",
+   "chapter": "Bioterror Goes Global",
+   "tags": [
+    "Revelations"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nRevelations\n\nThe terrorist group Il Veltro releases monsters in a floating city. Morgan Lansdale of the FBC turns a solar satellite on it and burns everything. It takes a year for anyone to ask why he was so quick to do it.",
+   "id": "cb4f11423a"
+  },
+  {
+   "title": "The Queen Zenobia",
+   "branch": "bc7553abe0",
+   "time": 12964.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Mediterranean Sea",
+   "chapter": "Bioterror Goes Global",
+   "tags": [
+    "Revelations"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nRevelations\n\nJill and Parker board a drifting ship to look for Chris, who was never there. It's a trap that leads to the t-Abyss virus, a second ship and a third, and finally proof that Lansdale set up the whole attack.",
+   "id": "2a26df4dcb"
+  },
+  {
+   "title": "Lost in Nightmares",
+   "branch": "bc7553abe0",
+   "time": 13361.0,
+   "prec": "month",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Spencer Estate",
+   "chapter": "Bioterror Goes Global",
+   "tags": [
+    "Resident Evil 5",
+    "not fact-checked"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil 5\n\nChris and Jill trace Spencer to his estate and find him already dead at Wesker's feet. Spencer had just told Wesker that he was made, not born. Wesker is winning the fight when Jill tackles him through a window, and both of them are gone.\n\nPLAY MODE:\nLost in Nightmares expansion",
+   "id": "fbbe259edf"
+  },
+  {
+   "title": "Kijuju and the Death of Wesker",
+   "branch": "bc7553abe0",
+   "time": 14304.0,
+   "prec": "month",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Kijuju, West Africa",
+   "chapter": "Bioterror Goes Global",
+   "tags": [
+    "Resident Evil 5"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil 5\n\nChris goes to West Africa for an arms dealer and finds Jill, alive and under Wesker's control. He and Sheva Alomar free her and stop Wesker from releasing Uroboros on the world. It ends in a volcano, with two rocket launchers.\n\nJill's own way out, with Josh Stone, is the Desperate Escape expansion.",
+   "id": "507d9230c5"
+  },
+  {
+   "title": "Claire and Moira Wake Up on Sein Island",
+   "branch": "bc7553abe0",
+   "time": 15005.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "Sein Island, Baltic Sea",
+   "chapter": "Bioterror Goes Global",
+   "tags": [
+    "Revelations 2"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nRevelations 2\n\nClaire and Barry's daughter Moira are taken from a TerraSave party and wake up in a prison with bracelets that measure fear. A voice called the Overseer is choosing somebody to live on inside. Claire gets away. Moira is buried when the tower falls.",
+   "id": "b7c4778e5d"
+  },
+  {
+   "title": "Barry Comes for His Daughter",
+   "branch": "bc7553abe0",
+   "time": 15185.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Sein Island, Baltic Sea",
+   "chapter": "Bioterror Goes Global",
+   "tags": [
+    "Revelations 2"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nRevelations 2\n\nSix months later Barry lands on the island, with a strange girl named Natalia as his guide. He finds what's left of Alex Wesker, and he finds Moira alive. Alex may have got what she wanted all the same.",
+   "id": "76b047cc8e"
+  },
+  {
+   "title": "The C-virus Appears in Edonia",
+   "branch": "bc7553abe0",
+   "time": 15698,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Edonia, Eastern Europe",
+   "chapter": "Bioterror Goes Global",
+   "tags": [
+    "Resident Evil 6"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil 6\n\nSherry Birkin, now an agent, has to get a mercenary named Jake Muller out of a civil war because his blood can stop a new virus. Chris loses his whole squad to a woman who looks like Ada Wong, and then loses his memory.",
+   "id": "350a6d9a46"
+  },
+  {
+   "title": "The Umbrella Corps Experiment",
+   "branch": "bc7553abe0",
+   "time": 15540.0,
+   "prec": "year",
+   "until": 15706.0,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "Various",
+   "chapter": "Bioterror Goes Global",
+   "tags": [
+    "Umbrella Corps"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nUmbrella Corps\n\nA man known only as 3A-7 is sent into infected places to test equipment, by people who'd rather he didn't come back. He keeps coming back. The game's multiplayer is set in 2016.",
+   "id": "e8a9c1549a"
+  },
+  {
+   "title": "The Tall Oaks Attack",
+   "branch": "bc7553abe0",
+   "time": 15885,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Tall Oaks, USA",
+   "chapter": "Bioterror Goes Global",
+   "tags": [
+    "Resident Evil 6"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil 6\n\nPresident Benford is about to tell the truth about Raccoon City. A gas attack turns him first, and Leon has to shoot him. Leon and Helena are blamed for it by the man who arranged it, Derek Simmons.",
+   "id": "24ad5d34f5"
+  },
+  {
+   "title": "Lanshiang",
+   "branch": "bc7553abe0",
+   "time": 15886,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Lanshiang, China",
+   "chapter": "Bioterror Goes Global",
+   "tags": [
+    "Resident Evil 6"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil 6\n\nEveryone ends up in the same burning city. The woman running Neo-Umbrella turns out to be Carla Radames, made into Ada's double by Simmons. Leon finishes Simmons. Piers infects himself to save Chris and stays behind. Jake learns who his father was, and who killed him.",
+   "id": "bb776bbb3d"
+  },
+  {
+   "title": "The Annabelle Runs Aground",
+   "branch": "bc7553abe0",
+   "time": 16344.0,
+   "prec": "month",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "Off Louisiana",
+   "chapter": "The Winters Family",
+   "tags": [
+    "Resident Evil 7",
+    "not fact-checked"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil 7\n\nMia is not a babysitter. She's escorting Eveline, a living weapon, by ship. Eveline decides that Mia should be her mother and sinks the ship.",
+   "id": "cb52ec7178"
+  },
+  {
+   "title": "The Bakers Take in Two Strangers",
+   "branch": "bc7553abe0",
+   "time": 16349.0,
+   "prec": "month",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "Dulvey, Louisiana",
+   "chapter": "The Winters Family",
+   "tags": [
+    "Resident Evil 7",
+    "not fact-checked"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil 7\n\nAfter a hurricane, Jack Baker finds a woman and a little girl in the swamp and brings them home. Within days his family belongs to Eveline.\n\nPLAY MODE:\nDaughters, in the Banned Footage expansion",
+   "id": "a3ba3cc050"
+  },
+  {
+   "title": "Ethan Goes to Find Mia",
+   "branch": "bc7553abe0",
+   "time": 17364.0,
+   "prec": "month",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Dulvey, Louisiana",
+   "chapter": "The Winters Family",
+   "tags": [
+    "Resident Evil 7"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil 7\n\nThree years after she vanished, Mia sends her husband an email. Ethan finds her in a rotting farmhouse and is attacked first by her and then by the whole family. He learns that the old woman in the wheelchair is Eveline.",
+   "id": "728708ba8f"
+  },
+  {
+   "title": "Ethan Cures Mia",
+   "branch": "bc7553abe0",
+   "time": 17367.0,
+   "prec": "month",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Dulvey, Louisiana",
+   "chapter": "The Winters Family",
+   "tags": [
+    "Resident Evil 7"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil 7\n\nThere's one dose left and two women on the dock. Ethan gives it to Mia. He destroys Eveline, and a helicopter lands with Chris Redfield in it, marked with an Umbrella logo.\n\nFUN FACT:\nVillage reveals that Jack killed Ethan on his first night in the house. The mould has been holding him together ever since.",
+   "id": "fac2cbdfc3"
+  },
+  {
+   "title": "Chris Hunts Lucas",
+   "branch": "bc7553abe0",
+   "time": 17368.0,
+   "prec": "month",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "Dulvey, Louisiana",
+   "chapter": "The Winters Family",
+   "tags": [
+    "Resident Evil 7",
+    "not fact-checked"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil 7\n\nLucas was cured years ago and has been selling reports on his own family. Chris follows him into the salt mine.\n\nPLAY MODE:\nNot a Hero expansion",
+   "id": "33ef184cdb"
+  },
+  {
+   "title": "Joe Baker Saves Zoe",
+   "branch": "bc7553abe0",
+   "time": 17402.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "Louisiana swamp",
+   "chapter": "The Winters Family",
+   "tags": [
+    "Resident Evil 7",
+    "not fact-checked"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil 7\n\nZoe has been left behind, half turned to crystal. Her uncle Joe carries her out and has to beat what's left of his own brother to do it.\n\nPLAY MODE:\nEnd of Zoe expansion",
+   "id": "9949d4979d"
+  },
+  {
+   "title": "Alyssa Ashcroft Is Murdered",
+   "branch": "bc7553abe0",
+   "time": 17532.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Wrenwood Hotel",
+   "chapter": "The Winters Family",
+   "tags": [
+    "Resident Evil Requiem"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil Requiem\n\nThe reporter who survived Raccoon City is killed at the Wrenwood Hotel. She had raised Grace since Spencer handed the child to her during an interview. She leaves a disk behind that nobody finds for eight years.",
+   "id": "af4dd8a043"
+  },
+  {
+   "title": "Rosemary Winters Is Born",
+   "branch": "bc7553abe0",
+   "time": 18476.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "Eastern Europe",
+   "chapter": "The Winters Family",
+   "tags": [
+    "Resident Evil Village",
+    "not fact-checked"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil Village\n\nEthan and Mia have been moved to Eastern Europe under the BSAA's protection. Their daughter seems healthy, and she's being watched.",
+   "id": "f8948d5c88"
+  },
+  {
+   "title": "Chris Takes Rose",
+   "branch": "bc7553abe0",
+   "time": 18666.0,
+   "prec": "month",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "Eastern Europe",
+   "chapter": "The Winters Family",
+   "tags": [
+    "Resident Evil Village"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil Village\n\nChris walks into the Winters' home, shoots Mia, and takes Ethan and the baby. It looks like murder. It was Miranda wearing Mia's face, and Chris doesn't say so until far too late. The convoy crashes and Ethan wakes up in the snow.",
+   "id": "ed634227bd"
+  },
+  {
+   "title": "Ethan and the Four Lords",
+   "branch": "bc7553abe0",
+   "time": 18667.0,
+   "prec": "month",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "The village, Eastern Europe",
+   "chapter": "The Winters Family",
+   "tags": [
+    "Resident Evil Village"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil Village\n\nRose has been divided between Miranda's four lords. Ethan goes through a castle, a doll maker's house, a flooded village and a factory to put her back together. Miranda tears out his heart, and he gets up again.",
+   "id": "13e2abb283"
+  },
+  {
+   "title": "Ethan Stays Behind",
+   "branch": "bc7553abe0",
+   "time": 18668.0,
+   "prec": "month",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "The village, Eastern Europe",
+   "chapter": "The Winters Family",
+   "tags": [
+    "Resident Evil Village"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil Village\n\nChris finds the real Mia alive in a cell. Ethan kills Miranda and is falling apart. He gives Rose to Chris, takes the detonator, and brings down the village and the thing under it.",
+   "id": "f0bda96c54"
+  },
+  {
+   "title": "Grace Is Sent to the Wrenwood Hotel",
+   "branch": "bc7553abe0",
+   "time": 20728.0,
+   "prec": "month",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Wrenwood Hotel",
+   "chapter": "Return to Raccoon City",
+   "tags": [
+    "Resident Evil Requiem"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil Requiem\n\nPeople who lived through Raccoon City are dying, and FBI analyst Grace Ashcroft has to investigate in the hotel where her mother was killed. She finds Alyssa's disk. Victor Gideon finds her. Leon, who is sick with the same thing, is just too late.",
+   "id": "43bc22dec9"
+  },
+  {
+   "title": "Rhodes Hill",
+   "branch": "bc7553abe0",
+   "time": 20730.0,
+   "prec": "month",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "Rhodes Hill Chronic Care Center",
+   "chapter": "Return to Raccoon City",
+   "tags": [
+    "Resident Evil Requiem"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil Requiem\n\nGrace gets out of her cell and is stalked through a care centre by something that can't stand the light. She frees a blind girl named Emily. When Emily changes, Leon shoots her, and Grace leaves with the men who did all this.",
+   "id": "4f2579bcd4"
+  },
+  {
+   "title": "Leon Returns to Raccoon City",
+   "branch": "bc7553abe0",
+   "time": 20732.0,
+   "prec": "month",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Ruins of Raccoon City",
+   "chapter": "Return to Raccoon City",
+   "tags": [
+    "Resident Evil Requiem"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil Requiem\n\nTwenty-eight years after his first day, Leon walks back into the ruins with Sherry on the radio. Zeno says that Spencer's last project, Elpis, is under the city, and that the missile in 1998 was sent to bury it.",
+   "id": "5e9d0f236f"
+  },
+  {
+   "title": "Grace Unlocks Elpis",
+   "branch": "bc7553abe0",
+   "time": 20735.0,
+   "prec": "month",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "The ARK, under Raccoon City",
+   "chapter": "Return to Raccoon City",
+   "tags": [
+    "Resident Evil Requiem"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil Requiem\n\nOn the disk, an old Spencer calls Grace his hope, and that's the password. Elpis isn't a weapon. It's a cure. Zeno loses his powers to it, Grace saves Leon with it, and Victor kills Zeno and turns into something like Nemesis. Leon puts him down, and Chris's Hound Wolf Squad pulls them out.",
+   "id": "a052499219"
+  },
+  {
+   "title": "Grace Takes Emily Home",
+   "branch": "bc7553abe0",
+   "time": 20794.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "Return to Raccoon City",
+   "tags": [
+    "Resident Evil Requiem"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil Requiem\n\nEmily is alive after all. Grace cures her and adopts her, the way Alyssa once did for Grace. Sherry is cured too. Back at the ARK, soldiers from an unknown group kill the BSAA team guarding it.\n\nThe game only says that this is some time later.",
+   "id": "8921951979"
+  },
+  {
+   "title": "Shadows of Rose",
+   "branch": "bc7553abe0",
+   "time": 24472.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Inside the Megamycete",
+   "chapter": "The Winters Family",
+   "tags": [
+    "Resident Evil Village"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil Village\n\nRose is sixteen and hates the powers that make her different. She goes into what's left of the mould's memory to get rid of them, and meets the father she can't remember.\n\nPLAY MODE:\nShadows of Rose expansion",
+   "id": "a9a041acb6"
+  },
+  {
+   "title": "Jill and Nemesis, Retold",
+   "branch": "32d96e876e",
+   "time": 10497,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Raccoon City",
+   "chapter": "Raccoon City",
+   "tags": [
+    "Resident Evil 3 (2020)"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil 3 (2020)\n\nNemesis comes through the wall of Jill's apartment. This version gives Carlos much more to do, including the search of the police station, and has Jill trying to stop the missile with a vaccine. Brad is bitten holding a door for her.",
+   "id": "365c902524"
+  },
+  {
+   "title": "Leon and Claire, Retold",
+   "branch": "32d96e876e",
+   "time": 10498,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Raccoon City",
+   "chapter": "Raccoon City",
+   "tags": [
+    "Resident Evil 2 (2019)"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil 2 (2019)\n\nThe same night, with the police station rebuilt and Mr. X walking through all of it. Leon follows Ada into the NEST lab, and Claire protects Sherry from her father.",
+   "id": "c3a8d118bc"
+  },
+  {
+   "title": "Raccoon City Falls, Retold",
+   "branch": "32d96e876e",
+   "time": 10500,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "Raccoon City",
+   "chapter": "Raccoon City",
+   "tags": [
+    "Resident Evil 3 (2020)"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil 3 (2020)\n\nNicholai destroys the vaccine that might have saved the city. Jill kills Nemesis with a rail gun, shoots Nicholai, and leaves him there.",
+   "id": "257a58d877"
+  },
+  {
+   "title": "Leon in Spain, Retold",
+   "branch": "32d96e876e",
+   "time": 12678.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Rural Spain",
+   "chapter": "Bioterror Goes Global",
+   "tags": [
+    "Resident Evil 4 (2023)"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil 4 (2023)\n\nLeon is a harder man here, and the job under Krauser that made him one is part of the story. Luis has a longer part and dies by Krauser's knife, not Saddler's. Ada's side is told in Separate Ways.",
+   "id": "efa1930f10"
+  },
+  {
+   "title": "Umbrella Sends Its Own to Clean Up",
+   "branch": "ba76ae0d7e",
+   "time": 10498,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Raccoon City",
+   "chapter": "Raccoon City",
+   "tags": [
+    "Operation Raccoon City"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nOperation Raccoon City\n\nA squad called Wolfpack is told to erase the evidence of what happened, and that includes the witnesses. At the end you choose whether Leon and Claire live.\n\nA second campaign follows the American soldiers of Echo Six.",
+   "id": "af85d467cc"
+  },
+  {
+   "title": "The Kidnapped of Raccoon City",
+   "branch": "78ec41bfa7",
+   "time": 10484.0,
+   "prec": "month",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "NEST2, Raccoon City",
+   "chapter": "Raccoon City",
+   "tags": [
+    "Resident Evil: Resistance"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil: Resistance\n\nFour civilians are locked in a facility and one player, a mastermind such as Annette Birkin or Nicholai, tries to stop them leaving.",
+   "id": "1d284ac669"
+  },
+  {
+   "title": "Waking Up in Umbrella's Hospital",
+   "branch": "1514a07fbe",
+   "time": 10490.0,
+   "prec": "month",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Raccoon City",
+   "chapter": "Raccoon City",
+   "tags": [
+    "Resident Evil Survival Unit"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil Survival Unit\n\nA survivor wakes up locked in an Umbrella hospital and ends up running a shelter in a mansion, with Leon, Claire and Jill as allies.",
+   "id": "a5b7696f29"
+  },
+  {
+   "title": "The Starlight",
+   "branch": "2af525c42f",
+   "time": 11503.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "The Starlight, Atlantic Ocean",
+   "chapter": "The Fall of Umbrella",
+   "tags": [
+    "Resident Evil Gaiden",
+    "not fact-checked"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil Gaiden\n\nLeon disappears on a cruise ship and Barry goes after him. They find Lucia, a girl with something growing in her. The last scene hints that the Leon who comes home isn't Leon. No later game mentions it.",
+   "id": "c4786f7a1d"
+  },
+  {
+   "title": "Barry Is Too Late for Moira",
+   "branch": "02e8b309bc",
+   "time": 15185.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Sein Island, Baltic Sea",
+   "chapter": "Bioterror Goes Global",
+   "tags": [
+    "Revelations 2"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nRevelations 2\n\nMoira never picks up the gun, and it's Claire who kills Neil. This time Moira doesn't survive the tower, and Barry reaches the island too late to find her.",
+   "id": "a1b00ed6d2"
+  },
+  {
+   "title": "Ethan Leaves with Zoe",
+   "branch": "69eb68a7d7",
+   "time": 17367.0,
+   "prec": "month",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "Dulvey, Louisiana",
+   "chapter": "The Winters Family",
+   "tags": [
+    "Resident Evil 7"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil 7\n\nEthan gives the last dose to Zoe and leaves Mia on the dock. Zoe dies on the boat anyway, and Ethan has to fight Mia later.",
+   "id": "56080e9d64"
+  },
+  {
+   "title": "Grace Destroys Elpis",
+   "branch": "d6474a0ae6",
+   "time": 20735.0,
+   "prec": "month",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "The ARK, under Raccoon City",
+   "chapter": "Return to Raccoon City",
+   "tags": [
+    "Resident Evil Requiem"
+   ],
+   "images": [],
+   "notes": "PLAY IT:\nResident Evil Requiem\n\nGrace doesn't trust what's behind the door and gives the wrong password. The ARK begins to destroy itself, and Zeno shoots Leon. The cure is gone and there's nobody left to give it to.",
+   "id": "368c511752"
+  },
+  {
+   "title": "Resident Evil",
+   "branch": "e9dc640078",
+   "time": 9577,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mainline"
+   ],
+   "images": [],
+   "notes": "First platform: PlayStation\n\nKnown as Biohazard in Japan.",
+   "id": "b156310e8c"
+  },
+  {
+   "title": "Resident Evil 2",
+   "branch": "e9dc640078",
+   "time": 10247,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mainline"
+   ],
+   "images": [],
+   "notes": "First platform: PlayStation",
+   "id": "ae792782c5"
+  },
+  {
+   "title": "Resident Evil 3: Nemesis",
+   "branch": "e9dc640078",
+   "time": 10856,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mainline"
+   ],
+   "images": [],
+   "notes": "First platform: PlayStation",
+   "id": "28da7c1f36"
+  },
+  {
+   "title": "Resident Evil Survivor",
+   "branch": "e9dc640078",
+   "time": 10983,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "spin-off"
+   ],
+   "images": [],
+   "notes": "First platform: PlayStation",
+   "id": "feaf9933b2"
+  },
+  {
+   "title": "Resident Evil – Code: Veronica",
+   "branch": "e9dc640078",
+   "time": 10990,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mainline"
+   ],
+   "images": [],
+   "notes": "First platform: Dreamcast\n\nIt has no number, but it carries on the main story.",
+   "id": "07919962f9"
+  },
+  {
+   "title": "Biohazard: i Survivor",
+   "branch": "f98acfcc03",
+   "time": 11363.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mobile"
+   ],
+   "images": [],
+   "notes": "First platform: Mobile phones",
+   "id": "148a94061f"
+  },
+  {
+   "title": "Biohazard: Zombie Shooter",
+   "branch": "f98acfcc03",
+   "time": 11423.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mobile"
+   ],
+   "images": [],
+   "notes": "First platform: Mobile phones",
+   "id": "13d86dc5cc"
+  },
+  {
+   "title": "Resident Evil: ZombieBuster",
+   "branch": "f98acfcc03",
+   "time": 11483.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mobile"
+   ],
+   "images": [],
+   "notes": "First platform: Mobile phones\n\nRemade in 2011, in Japan only.",
+   "id": "7c204c2cda"
+  },
+  {
+   "title": "Resident Evil Survivor 2 – Code: Veronica",
+   "branch": "e9dc640078",
+   "time": 11634,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "spin-off"
+   ],
+   "images": [],
+   "notes": "First platform: Arcade, PlayStation 2\n\nAn arcade light-gun version of Code: Veronica's story, so it has no event of its own.",
+   "id": "f0941598df"
+  },
+  {
+   "title": "Resident Evil Gaiden",
+   "branch": "e9dc640078",
+   "time": 11670,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "spin-off"
+   ],
+   "images": [],
+   "notes": "First platform: Game Boy Color",
+   "id": "85ed780831"
+  },
+  {
+   "title": "Resident Evil (2002 remake)",
+   "branch": "e9dc640078",
+   "time": 11768,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "remake"
+   ],
+   "images": [],
+   "notes": "First platform: GameCube",
+   "id": "b15500126b"
+  },
+  {
+   "title": "Resident Evil: Assault the Nightmare",
+   "branch": "f98acfcc03",
+   "time": 11728.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mobile"
+   ],
+   "images": [],
+   "notes": "First platform: Mobile phones",
+   "id": "6a2a69204b"
+  },
+  {
+   "title": "Resident Evil Zero",
+   "branch": "e9dc640078",
+   "time": 12003,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mainline"
+   ],
+   "images": [],
+   "notes": "First platform: GameCube",
+   "id": "ffbe5d6315"
+  },
+  {
+   "title": "Resident Evil: Dead Aim",
+   "branch": "e9dc640078",
+   "time": 12096,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "spin-off"
+   ],
+   "images": [],
+   "notes": "First platform: PlayStation 2",
+   "id": "41e3f60568"
+  },
+  {
+   "title": "Resident Evil: The Missions",
+   "branch": "f98acfcc03",
+   "time": 12387,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mobile"
+   ],
+   "images": [],
+   "notes": "First platform: Mobile phones\n\nA 3D version followed in 2005.",
+   "id": "f76825e6fc"
+  },
+  {
+   "title": "Resident Evil Outbreak",
+   "branch": "e9dc640078",
+   "time": 12397,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "spin-off"
+   ],
+   "images": [],
+   "notes": "First platform: PlayStation 2",
+   "id": "7ddf9ad0db"
+  },
+  {
+   "title": "Resident Evil: Confidential Report",
+   "branch": "f98acfcc03",
+   "time": 12431,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mobile"
+   ],
+   "images": [],
+   "notes": "First platform: Mobile phones",
+   "id": "18fdceadeb"
+  },
+  {
+   "title": "Biohazard: The Stories",
+   "branch": "f98acfcc03",
+   "time": 12458.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mobile"
+   ],
+   "images": [],
+   "notes": "First platform: Mobile phones",
+   "id": "568e51a2bc"
+  },
+  {
+   "title": "Resident Evil Outbreak: File #2",
+   "branch": "e9dc640078",
+   "time": 12670,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "spin-off"
+   ],
+   "images": [],
+   "notes": "First platform: PlayStation 2",
+   "id": "ce38ead30b"
+  },
+  {
+   "title": "Resident Evil 4",
+   "branch": "e9dc640078",
+   "time": 12794,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mainline"
+   ],
+   "images": [],
+   "notes": "First platform: GameCube",
+   "id": "cd239e11aa"
+  },
+  {
+   "title": "Resident Evil 4: Mobile Edition",
+   "branch": "f98acfcc03",
+   "time": 12824.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mobile"
+   ],
+   "images": [],
+   "notes": "First platform: N-Gage",
+   "id": "cc6d5fd613"
+  },
+  {
+   "title": "Biohazard: The Operations",
+   "branch": "f98acfcc03",
+   "time": 13554.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mobile"
+   ],
+   "images": [],
+   "notes": "First platform: Mobile phones",
+   "id": "7a44c15fd7"
+  },
+  {
+   "title": "Biohazard: The Episodes",
+   "branch": "f98acfcc03",
+   "time": 13614.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mobile"
+   ],
+   "images": [],
+   "notes": "First platform: Mobile phones",
+   "id": "f1d9a1216c"
+  },
+  {
+   "title": "Resident Evil: The Umbrella Chronicles",
+   "branch": "e9dc640078",
+   "time": 13830,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "spin-off"
+   ],
+   "images": [],
+   "notes": "First platform: Wii",
+   "id": "af77f2625d"
+  },
+  {
+   "title": "Resident Evil: Genesis",
+   "branch": "f98acfcc03",
+   "time": 13943,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mobile"
+   ],
+   "images": [],
+   "notes": "First platform: Mobile phones",
+   "id": "c7dac8d440"
+  },
+  {
+   "title": "Resident Evil: Degeneration",
+   "branch": "f98acfcc03",
+   "time": 13919.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mobile"
+   ],
+   "images": [],
+   "notes": "First platform: Mobile phones, N-Gage\n\nBased on the animated film.",
+   "id": "742b0ee542"
+  },
+  {
+   "title": "Resident Evil 5",
+   "branch": "e9dc640078",
+   "time": 14308,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mainline"
+   ],
+   "images": [],
+   "notes": "First platform: PlayStation 3, Xbox 360",
+   "id": "b386b232b7"
+  },
+  {
+   "title": "Resident Evil: Uprising",
+   "branch": "f98acfcc03",
+   "time": 14285.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mobile"
+   ],
+   "images": [],
+   "notes": "First platform: Mobile phones\n\nA sequel to Genesis.",
+   "id": "3a12983238"
+  },
+  {
+   "title": "Resident Evil: The Darkside Chronicles",
+   "branch": "e9dc640078",
+   "time": 14565,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "spin-off"
+   ],
+   "images": [],
+   "notes": "First platform: Wii",
+   "id": "7d86c05613"
+  },
+  {
+   "title": "Biohazard Survival Door",
+   "branch": "f98acfcc03",
+   "time": 14650.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mobile"
+   ],
+   "images": [],
+   "notes": "First platform: Mobile phones",
+   "id": "f4ebf64ce1"
+  },
+  {
+   "title": "Resident Evil: Afterlife",
+   "branch": "f98acfcc03",
+   "time": 14710.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mobile"
+   ],
+   "images": [],
+   "notes": "First platform: Mobile phones\n\nBased on the live-action film.",
+   "id": "13feb8fb7d"
+  },
+  {
+   "title": "Resident Evil: Mercenaries VS.",
+   "branch": "f98acfcc03",
+   "time": 15078,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mobile"
+   ],
+   "images": [],
+   "notes": "First platform: iOS",
+   "id": "5cedf2cceb"
+  },
+  {
+   "title": "Resident Evil: The Mercenaries 3D",
+   "branch": "e9dc640078",
+   "time": 15127,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "spin-off"
+   ],
+   "images": [],
+   "notes": "First platform: Nintendo 3DS\n\nScore attack only, with no story.",
+   "id": "343f0434fc"
+  },
+  {
+   "title": "Resident Evil Outbreak Survive",
+   "branch": "f98acfcc03",
+   "time": 15175.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mobile"
+   ],
+   "images": [],
+   "notes": "First platform: Mobile phones",
+   "id": "2d20a19d97"
+  },
+  {
+   "title": "Resident Evil: Revelations",
+   "branch": "e9dc640078",
+   "time": 15365,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "spin-off"
+   ],
+   "images": [],
+   "notes": "First platform: Nintendo 3DS",
+   "id": "6bed73e4ea"
+  },
+  {
+   "title": "Resident Evil: Operation Raccoon City",
+   "branch": "e9dc640078",
+   "time": 15419,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "spin-off"
+   ],
+   "images": [],
+   "notes": "First platform: PlayStation 3, Xbox 360",
+   "id": "deaf8acd4a"
+  },
+  {
+   "title": "Minna to Biohazard Clan Master",
+   "branch": "f98acfcc03",
+   "time": 15490.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mobile"
+   ],
+   "images": [],
+   "notes": "First platform: Mobile phones\n\nJapan only, as far as could be found.",
+   "id": "2aa90d1a9a"
+  },
+  {
+   "title": "Resident Evil 6",
+   "branch": "e9dc640078",
+   "time": 15615,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mainline"
+   ],
+   "images": [],
+   "notes": "First platform: PlayStation 3, Xbox 360",
+   "id": "e91e3c85dc"
+  },
+  {
+   "title": "Resident Evil: Revelations 2",
+   "branch": "e9dc640078",
+   "time": 16490,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "spin-off"
+   ],
+   "images": [],
+   "notes": "First platform: PlayStation 3 and 4, Xbox 360 and One, Windows\n\nReleased in weekly episodes.",
+   "id": "260713b791"
+  },
+  {
+   "title": "Minna to Biohazard Team Survive",
+   "branch": "f98acfcc03",
+   "time": 16586.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mobile"
+   ],
+   "images": [],
+   "notes": "First platform: Mobile phones",
+   "id": "b6c8f80b92"
+  },
+  {
+   "title": "Umbrella Corps",
+   "branch": "e9dc640078",
+   "time": 16973,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "spin-off"
+   ],
+   "images": [],
+   "notes": "First platform: PlayStation 4, Windows",
+   "id": "3372c62ecd"
+  },
+  {
+   "title": "Resident Evil 7: Biohazard",
+   "branch": "e9dc640078",
+   "time": 17190,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mainline"
+   ],
+   "images": [],
+   "notes": "First platform: PlayStation 4, Xbox One, Windows",
+   "id": "3622234bbc"
+  },
+  {
+   "title": "Bakahaza",
+   "branch": "f98acfcc03",
+   "time": 17317.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mobile"
+   ],
+   "images": [],
+   "notes": "First platform: Mobile phones",
+   "id": "01ca7440e5"
+  },
+  {
+   "title": "Resident Evil 2 (2019 remake)",
+   "branch": "e9dc640078",
+   "time": 17921,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "remake"
+   ],
+   "images": [],
+   "notes": "First platform: PlayStation 4, Xbox One, Windows",
+   "id": "0decd6287e"
+  },
+  {
+   "title": "Resident Evil 3 (2020 remake)",
+   "branch": "e9dc640078",
+   "time": 18355,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "remake"
+   ],
+   "images": [],
+   "notes": "First platform: PlayStation 4, Xbox One, Windows",
+   "id": "ab4b1080f4"
+  },
+  {
+   "title": "Resident Evil: Resistance",
+   "branch": "e9dc640078",
+   "time": 18355,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "spin-off"
+   ],
+   "images": [],
+   "notes": "First platform: PlayStation 4, Xbox One, Windows\n\nCame with the remake of 3.",
+   "id": "14c87e3bc6"
+  },
+  {
+   "title": "Resident Evil Village",
+   "branch": "e9dc640078",
+   "time": 18754,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mainline"
+   ],
+   "images": [],
+   "notes": "First platform: PlayStation 4 and 5, Xbox One and Series X/S, Windows, Stadia",
+   "id": "0c3fa151e1"
+  },
+  {
+   "title": "Resident Evil Re:Verse",
+   "branch": "e9dc640078",
+   "time": 19293,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "spin-off"
+   ],
+   "images": [],
+   "notes": "First platform: PlayStation, Xbox, Windows\n\nA multiplayer extra for Village with no story. The servers closed on 29 June 2025.",
+   "id": "92baca49d7"
+  },
+  {
+   "title": "Resident Evil 4 (2023 remake)",
+   "branch": "e9dc640078",
+   "time": 19440,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "remake"
+   ],
+   "images": [],
+   "notes": "First platform: PlayStation 4 and 5, Xbox Series X/S, Windows",
+   "id": "09a6a92565"
+  },
+  {
+   "title": "Resident Evil Survival Unit",
+   "branch": "f98acfcc03",
+   "time": 20410,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mobile"
+   ],
+   "images": [],
+   "notes": "First platform: iOS, Android",
+   "id": "a046df2389"
+  },
+  {
+   "title": "Resident Evil Requiem",
+   "branch": "e9dc640078",
+   "time": 20511,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "mainline"
+   ],
+   "images": [],
+   "notes": "First platform: PlayStation 5, Xbox Series X/S, Switch 2, Windows",
+   "id": "5db4ed0626"
+  },
+  {
+   "title": "Requiem: Echoes of Spencer (upcoming)",
+   "branch": "e9dc640078",
+   "time": 20896,
+   "prec": "day",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": false,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "upcoming"
+   ],
+   "images": [],
+   "notes": "First platform: PlayStation 5, Xbox Series X/S, Switch 2, Windows\n\nAn expansion set before Requiem, with Chris Redfield. Announced in December 2026. When it takes place hasn't been said, so it isn't in the story yet.",
+   "id": "707d79a80b"
+  },
+  {
+   "title": "Resident Evil Veronica (upcoming)",
+   "branch": "e9dc640078",
+   "time": 21099.0,
+   "prec": "year",
+   "until": null,
+   "until_prec": "year",
+   "owner": null,
+   "key": true,
+   "place": "",
+   "chapter": "",
+   "tags": [
+    "upcoming"
+   ],
+   "images": [],
+   "notes": "First platform: PlayStation 5, Xbox Series X/S, Switch 2, Windows\n\nThe remake of Code: Veronica, planned for autumn 2027.",
+   "id": "e0c127aff1"
+  }
+ ],
+ "characters": [
+  {
+   "name": "Chris Redfield",
+   "color": "#D2691E",
+   "path": [
+    "2907a96d99",
+    "ce043d0ad4",
+    "f50fb49618",
+    "2a26df4dcb",
+    "fbbe259edf",
+    "507d9230c5",
+    "350a6d9a46",
+    "bb776bbb3d",
+    "fac2cbdfc3",
+    "33ef184cdb",
+    "ed634227bd",
+    "f0bda96c54"
+   ],
+   "shown": true,
+   "death": null,
+   "notes": "S.T.A.R.S. marksman, then a founding member of the BSAA. He spends most of his life chasing Wesker, and later leads the Hound Wolf Squad.\n\nFirst appearance: Resident Evil (1996)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "eb0b3ffd60"
+  },
+  {
+   "name": "Jill Valentine",
+   "color": "#3A7BC8",
+   "path": [
+    "2907a96d99",
+    "aca7dc9b92",
+    "8b5956d519",
+    "f50fb49618",
+    "2a26df4dcb",
+    "fbbe259edf",
+    "507d9230c5"
+   ],
+   "shown": true,
+   "death": null,
+   "notes": "S.T.A.R.S. officer who survives the mansion and then the fall of Raccoon City. Chris's partner in the BSAA.\n\nFirst appearance: Resident Evil (1996)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "a5d45c0cf4"
+  },
+  {
+   "name": "Leon S. Kennedy",
+   "color": "#8E9B1F",
+   "path": [
+    "6d3317a4d3",
+    "fd88375354",
+    "0661c3af66",
+    "24ad5d34f5",
+    "bb776bbb3d",
+    "43bc22dec9",
+    "4f2579bcd4",
+    "5e9d0f236f",
+    "a052499219"
+   ],
+   "shown": true,
+   "death": null,
+   "notes": "A police officer whose first day on the job is the end of Raccoon City. He becomes a government agent.\n\nFirst appearance: Resident Evil 2 (1998)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "52a5096159"
+  },
+  {
+   "name": "Claire Redfield",
+   "color": "#B23A77",
+   "path": [
+    "6d3317a4d3",
+    "be281b7b01",
+    "ce043d0ad4",
+    "b7c4778e5d",
+    "76b047cc8e"
+   ],
+   "shown": true,
+   "death": null,
+   "notes": "Chris's younger sister. She goes to Raccoon City looking for him and later works for the aid group TerraSave.\n\nFirst appearance: Resident Evil 2 (1998)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "d3d5d38b20"
+  },
+  {
+   "name": "Ada Wong",
+   "color": "#149174",
+   "path": [
+    "6d3317a4d3",
+    "0661c3af66",
+    "bb776bbb3d"
+   ],
+   "shown": true,
+   "death": null,
+   "notes": "A spy who is always working for somebody else, and who keeps saving Leon anyway.\n\nFirst appearance: Resident Evil 2 (1998)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "fe2e09c396"
+  },
+  {
+   "name": "Albert Wesker",
+   "color": "#7D5BBE",
+   "path": [
+    "80b21bb291",
+    "a57a967f0d",
+    "2907a96d99",
+    "ce043d0ad4",
+    "f50fb49618",
+    "fbbe259edf",
+    "507d9230c5"
+   ],
+   "shown": true,
+   "death": "507d9230c5",
+   "notes": "Umbrella researcher, S.T.A.R.S. captain and traitor. He plans on surviving everybody.\n\nFirst appearance: Resident Evil (1996)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "6bf01f5459"
+  },
+  {
+   "name": "Ethan Winters",
+   "color": "#A0522D",
+   "path": [
+    "728708ba8f",
+    "fac2cbdfc3",
+    "f8948d5c88",
+    "ed634227bd",
+    "13e2abb283",
+    "f0bda96c54"
+   ],
+   "shown": true,
+   "death": "f0bda96c54",
+   "notes": "An ordinary man who goes to Louisiana to find his wife.\n\nFirst appearance: Resident Evil 7 (2017)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "78a004b2da"
+  },
+  {
+   "name": "Grace Ashcroft",
+   "color": "#4F6D7A",
+   "path": [
+    "af4dd8a043",
+    "43bc22dec9",
+    "4f2579bcd4",
+    "5e9d0f236f",
+    "a052499219",
+    "8921951979"
+   ],
+   "shown": true,
+   "death": null,
+   "notes": "FBI analyst, raised by the reporter Alyssa Ashcroft.\n\nFirst appearance: Resident Evil Requiem (2026)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "cf6d0f332d"
+  },
+  {
+   "name": "Sherry Birkin",
+   "color": "#D2691E",
+   "path": [
+    "6d3317a4d3",
+    "350a6d9a46",
+    "bb776bbb3d",
+    "8921951979"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "William and Annette's daughter. She survives the G-virus and grows up to be a government agent.\n\nFirst appearance: Resident Evil 2 (1998)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "68c00cf826"
+  },
+  {
+   "name": "Barry Burton",
+   "color": "#3A7BC8",
+   "path": [
+    "2907a96d99",
+    "76b047cc8e"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "S.T.A.R.S. weapons expert and a father first. Wesker used his family to blackmail him.\n\nFirst appearance: Resident Evil (1996)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "a63dec403e"
+  },
+  {
+   "name": "Rebecca Chambers",
+   "color": "#8E9B1F",
+   "path": [
+    "33a5f03c60",
+    "2907a96d99"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "The S.T.A.R.S. medic, 18 years old on her first mission.\n\nFirst appearance: Resident Evil (1996)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "0ce9c6cae5"
+  },
+  {
+   "name": "Billy Coen",
+   "color": "#B23A77",
+   "path": [
+    "33a5f03c60"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "A former Marine on his way to be executed for a massacre he says he didn't commit.\n\nFirst appearance: Resident Evil Zero (2002)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "b0ae9b0afa"
+  },
+  {
+   "name": "Oswell E. Spencer",
+   "color": "#149174",
+   "path": [
+    "940cbba8df",
+    "cad3f9c3b0",
+    "fbbe259edf"
+   ],
+   "shown": false,
+   "death": "fbbe259edf",
+   "notes": "The last of Umbrella's three founders. He wanted to become a god and grew old instead.",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "a9b1e53acf"
+  },
+  {
+   "name": "James Marcus",
+   "color": "#7D5BBE",
+   "path": [
+    "cad3f9c3b0",
+    "a57a967f0d"
+   ],
+   "shown": false,
+   "death": "a57a967f0d",
+   "notes": "Umbrella founder who created the t-Virus and was murdered for it.\n\nFirst appearance: Resident Evil Zero (2002)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "6a490e88dc"
+  },
+  {
+   "name": "William Birkin",
+   "color": "#A0522D",
+   "path": [
+    "80b21bb291",
+    "a57a967f0d",
+    "ab6ae472da",
+    "171355785c",
+    "6d3317a4d3"
+   ],
+   "shown": false,
+   "death": "6d3317a4d3",
+   "notes": "The scientist behind the G-virus. He injects himself rather than hand it over.\n\nFirst appearance: Resident Evil 2 (1998)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "99ef894e7f"
+  },
+  {
+   "name": "Annette Birkin",
+   "color": "#4F6D7A",
+   "path": [
+    "171355785c",
+    "6d3317a4d3"
+   ],
+   "shown": false,
+   "death": "6d3317a4d3",
+   "notes": "William's wife and fellow researcher.\n\nFirst appearance: Resident Evil 2 (1998)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "28168c96d7"
+  },
+  {
+   "name": "Carlos Oliveira",
+   "color": "#D2691E",
+   "path": [
+    "aca7dc9b92",
+    "8b5956d519"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "An Umbrella mercenary who works out that his employers never meant to rescue anybody.\n\nFirst appearance: Resident Evil 3: Nemesis (1999)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "06270cdf45"
+  },
+  {
+   "name": "Nicholai Ginovaef",
+   "color": "#3A7BC8",
+   "path": [
+    "aca7dc9b92",
+    "8b5956d519"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "A mercenary in Raccoon City to collect combat data, and money.\n\nFirst appearance: Resident Evil 3: Nemesis (1999)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "185d0e703d"
+  },
+  {
+   "name": "Brad Vickers",
+   "color": "#8E9B1F",
+   "path": [
+    "2907a96d99",
+    "aca7dc9b92",
+    "365c902524"
+   ],
+   "shown": false,
+   "death": "365c902524",
+   "notes": "The S.T.A.R.S. helicopter pilot.\n\nFirst appearance: Resident Evil (1996)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "1f9d4ddd8f"
+  },
+  {
+   "name": "HUNK",
+   "color": "#B23A77",
+   "path": [
+    "171355785c",
+    "06440c44cc"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "Umbrella's clean-up man, known for being the only one who comes back.\n\nFirst appearance: Resident Evil 2 (1998)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "6ab0ae9c29"
+  },
+  {
+   "name": "Alyssa Ashcroft",
+   "color": "#149174",
+   "path": [
+    "e4c3ce8128",
+    "8b5956d519",
+    "af4dd8a043"
+   ],
+   "shown": false,
+   "death": "af4dd8a043",
+   "notes": "A newspaper reporter who survives Raccoon City and never lets go of the story. Grace's adoptive mother.\n\nFirst appearance: Resident Evil Outbreak (2003)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "3e25165b45"
+  },
+  {
+   "name": "Kevin Ryman",
+   "color": "#7D5BBE",
+   "path": [
+    "e4c3ce8128",
+    "8b5956d519"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "A Raccoon City police officer, one of the eight playable survivors.\n\nFirst appearance: Resident Evil Outbreak (2003)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "7da0164d99"
+  },
+  {
+   "name": "George Hamilton",
+   "color": "#A0522D",
+   "path": [
+    "e4c3ce8128",
+    "8b5956d519"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "A surgeon, one of the eight playable survivors.\n\nFirst appearance: Resident Evil Outbreak (2003)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "895f5c7091"
+  },
+  {
+   "name": "Ark Thompson",
+   "color": "#4F6D7A",
+   "path": [
+    "37588963cb"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "A private detective and a friend of Leon's.\n\nFirst appearance: Resident Evil Survivor (2000)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "c38c10acd3"
+  },
+  {
+   "name": "Steve Burnside",
+   "color": "#D2691E",
+   "path": [
+    "be281b7b01",
+    "ce043d0ad4"
+   ],
+   "shown": false,
+   "death": "ce043d0ad4",
+   "notes": "A teenager imprisoned on Rockfort Island because of his father.\n\nFirst appearance: Code: Veronica (2000)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "68aaf7176d"
+  },
+  {
+   "name": "Alexia Ashford",
+   "color": "#3A7BC8",
+   "path": [
+    "0bf93b2663",
+    "ce043d0ad4"
+   ],
+   "shown": false,
+   "death": "ce043d0ad4",
+   "notes": "A child genius who puts herself to sleep for fifteen years to bond with her own virus.\n\nFirst appearance: Code: Veronica (2000)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "61c68987df"
+  },
+  {
+   "name": "Alfred Ashford",
+   "color": "#8E9B1F",
+   "path": [
+    "0bf93b2663",
+    "be281b7b01",
+    "ce043d0ad4"
+   ],
+   "shown": false,
+   "death": "ce043d0ad4",
+   "notes": "Alexia's twin and the commander of Rockfort Island.\n\nFirst appearance: Code: Veronica (2000)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "b3c59ece19"
+  },
+  {
+   "name": "Bruce McGivern",
+   "color": "#B23A77",
+   "path": [
+    "f73dfa6cbd"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "An American agent sent after the hijacked liner.\n\nFirst appearance: Resident Evil: Dead Aim (2003)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "ab52a2ea1c"
+  },
+  {
+   "name": "Fong Ling",
+   "color": "#149174",
+   "path": [
+    "f73dfa6cbd"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "A Chinese agent on the same case, for a government that won't cooperate with Bruce's.\n\nFirst appearance: Resident Evil: Dead Aim (2003)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "467145fdb1"
+  },
+  {
+   "name": "Jack Krauser",
+   "color": "#7D5BBE",
+   "path": [
+    "fd88375354",
+    "0661c3af66"
+   ],
+   "shown": false,
+   "death": "0661c3af66",
+   "notes": "Leon's partner in South America, and later his enemy.\n\nFirst appearance: Resident Evil 4 (2005)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "afb5fdcf80"
+  },
+  {
+   "name": "Manuela Hidalgo",
+   "color": "#A0522D",
+   "path": [
+    "fd88375354"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "Javier's daughter, kept alive by the T-Veronica virus.\n\nFirst appearance: The Darkside Chronicles (2009)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "7c7c7acef0"
+  },
+  {
+   "name": "Sergei Vladimir",
+   "color": "#4F6D7A",
+   "path": [
+    "f50fb49618"
+   ],
+   "shown": false,
+   "death": "f50fb49618",
+   "notes": "Umbrella's most loyal officer.\n\nFirst appearance: The Umbrella Chronicles (2007)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "a609c4b741"
+  },
+  {
+   "name": "Ashley Graham",
+   "color": "#D2691E",
+   "path": [
+    "0661c3af66"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "The US president's daughter.\n\nFirst appearance: Resident Evil 4 (2005)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "55f0eafe30"
+  },
+  {
+   "name": "Luis Serra",
+   "color": "#3A7BC8",
+   "path": [
+    "0661c3af66"
+   ],
+   "shown": false,
+   "death": "0661c3af66",
+   "notes": "A researcher trying to undo the work he did for Los Illuminados.\n\nFirst appearance: Resident Evil 4 (2005)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "9761adc622"
+  },
+  {
+   "name": "Osmund Saddler",
+   "color": "#8E9B1F",
+   "path": [
+    "0661c3af66"
+   ],
+   "shown": false,
+   "death": "0661c3af66",
+   "notes": "Leader of the cult Los Illuminados.\n\nFirst appearance: Resident Evil 4 (2005)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "5b45c48eb5"
+  },
+  {
+   "name": "Parker Luciani",
+   "color": "#B23A77",
+   "path": [
+    "cb4f11423a",
+    "2a26df4dcb"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "Jill's BSAA partner, who was at Terragrigia when it burned.\n\nFirst appearance: Resident Evil: Revelations (2012)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "18f382c1f0"
+  },
+  {
+   "name": "Jessica Sherawat",
+   "color": "#149174",
+   "path": [
+    "cb4f11423a",
+    "2a26df4dcb"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "A BSAA agent with another employer.\n\nFirst appearance: Resident Evil: Revelations (2012)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "6c58d01501"
+  },
+  {
+   "name": "Sheva Alomar",
+   "color": "#7D5BBE",
+   "path": [
+    "507d9230c5"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "A BSAA agent from West Africa, and Chris's partner in Kijuju.\n\nFirst appearance: Resident Evil 5 (2009)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "ad87d75038"
+  },
+  {
+   "name": "Josh Stone",
+   "color": "#A0522D",
+   "path": [
+    "507d9230c5"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "Leader of the BSAA's Delta Team.\n\nFirst appearance: Resident Evil 5 (2009)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "31eeed2f09"
+  },
+  {
+   "name": "Excella Gionne",
+   "color": "#4F6D7A",
+   "path": [
+    "507d9230c5"
+   ],
+   "shown": false,
+   "death": "507d9230c5",
+   "notes": "A Tricell executive who thinks she's Wesker's partner.\n\nFirst appearance: Resident Evil 5 (2009)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "71ba4588f1"
+  },
+  {
+   "name": "Moira Burton",
+   "color": "#D2691E",
+   "path": [
+    "b7c4778e5d",
+    "76b047cc8e"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "Barry's older daughter. She hates guns and has a reason to.\n\nFirst appearance as a lead: Resident Evil: Revelations 2 (2015)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "30aea20d04"
+  },
+  {
+   "name": "Natalia Korda",
+   "color": "#3A7BC8",
+   "path": [
+    "b7c4778e5d",
+    "76b047cc8e"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "A girl on the island who can sense monsters and doesn't feel fear.\n\nFirst appearance: Resident Evil: Revelations 2 (2015)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "ccd10f13cc"
+  },
+  {
+   "name": "Alex Wesker",
+   "color": "#8E9B1F",
+   "path": [
+    "b7c4778e5d",
+    "76b047cc8e"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "The Overseer. She is looking for a way to live forever.\n\nFirst appearance: Resident Evil: Revelations 2 (2015)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "32f87edbf0"
+  },
+  {
+   "name": "Jake Muller",
+   "color": "#B23A77",
+   "path": [
+    "350a6d9a46",
+    "bb776bbb3d"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "A mercenary with antibodies to the C-virus. Albert Wesker's son.\n\nFirst appearance: Resident Evil 6 (2012)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "27ed6c99bd"
+  },
+  {
+   "name": "Helena Harper",
+   "color": "#149174",
+   "path": [
+    "24ad5d34f5",
+    "bb776bbb3d"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "A Secret Service agent blackmailed into helping with the Tall Oaks attack.\n\nFirst appearance: Resident Evil 6 (2012)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "e4fcedbdc4"
+  },
+  {
+   "name": "Piers Nivans",
+   "color": "#7D5BBE",
+   "path": [
+    "350a6d9a46",
+    "bb776bbb3d"
+   ],
+   "shown": false,
+   "death": "bb776bbb3d",
+   "notes": "The sniper who drags Chris back to work.\n\nFirst appearance: Resident Evil 6 (2012)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "5f8428e53f"
+  },
+  {
+   "name": "Carla Radames",
+   "color": "#A0522D",
+   "path": [
+    "350a6d9a46",
+    "bb776bbb3d"
+   ],
+   "shown": false,
+   "death": "bb776bbb3d",
+   "notes": "A scientist turned into a copy of Ada Wong by a man who couldn't have the real one.\n\nFirst appearance: Resident Evil 6 (2012)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "15f3fc72c4"
+  },
+  {
+   "name": "Derek Simmons",
+   "color": "#4F6D7A",
+   "path": [
+    "24ad5d34f5",
+    "bb776bbb3d"
+   ],
+   "shown": false,
+   "death": "bb776bbb3d",
+   "notes": "The National Security Advisor.\n\nFirst appearance: Resident Evil 6 (2012)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "1aea7a7f47"
+  },
+  {
+   "name": "Mia Winters",
+   "color": "#D2691E",
+   "path": [
+    "cb52ec7178",
+    "a3ba3cc050",
+    "728708ba8f",
+    "fac2cbdfc3",
+    "f8948d5c88",
+    "f0bda96c54"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "Ethan's wife. She told him she had a babysitting job.\n\nFirst appearance: Resident Evil 7 (2017)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "c074d8280f"
+  },
+  {
+   "name": "Eveline",
+   "color": "#3A7BC8",
+   "path": [
+    "cb52ec7178",
+    "a3ba3cc050",
+    "728708ba8f",
+    "fac2cbdfc3"
+   ],
+   "shown": false,
+   "death": "fac2cbdfc3",
+   "notes": "A bioweapon in the shape of a girl, who wants a family.\n\nFirst appearance: Resident Evil 7 (2017)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "55d142cb89"
+  },
+  {
+   "name": "Jack Baker",
+   "color": "#8E9B1F",
+   "path": [
+    "a3ba3cc050",
+    "728708ba8f",
+    "9949d4979d"
+   ],
+   "shown": false,
+   "death": "9949d4979d",
+   "notes": "He took in two strangers after a storm.\n\nFirst appearance: Resident Evil 7 (2017)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "b39b2a2a31"
+  },
+  {
+   "name": "Marguerite Baker",
+   "color": "#B23A77",
+   "path": [
+    "a3ba3cc050",
+    "728708ba8f"
+   ],
+   "shown": false,
+   "death": "728708ba8f",
+   "notes": "Jack's wife.\n\nFirst appearance: Resident Evil 7 (2017)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "0553986633"
+  },
+  {
+   "name": "Zoe Baker",
+   "color": "#149174",
+   "path": [
+    "a3ba3cc050",
+    "728708ba8f",
+    "fac2cbdfc3",
+    "9949d4979d"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "The Bakers' daughter, who fights the infection the longest.\n\nFirst appearance: Resident Evil 7 (2017)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "d6a896b91e"
+  },
+  {
+   "name": "Joe Baker",
+   "color": "#7D5BBE",
+   "path": [
+    "9949d4979d"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "Jack's brother, who lives in the swamp and punches alligators.\n\nFirst appearance: End of Zoe (2017)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "1d5197a766"
+  },
+  {
+   "name": "Lucas Baker",
+   "color": "#A0522D",
+   "path": [
+    "a3ba3cc050",
+    "728708ba8f",
+    "33ef184cdb"
+   ],
+   "shown": false,
+   "death": "33ef184cdb",
+   "notes": "The Bakers' son. He was cured long ago and carried on anyway.\n\nFirst appearance: Resident Evil 7 (2017)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "42ebe5e1d7"
+  },
+  {
+   "name": "Mother Miranda",
+   "color": "#4F6D7A",
+   "path": [
+    "d3a9a0145b",
+    "940cbba8df",
+    "ed634227bd",
+    "13e2abb283",
+    "f0bda96c54"
+   ],
+   "shown": false,
+   "death": "f0bda96c54",
+   "notes": "She lost her daughter and spent a century trying to get her back.\n\nFirst appearance: Resident Evil Village (2021)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "cf39c95d87"
+  },
+  {
+   "name": "Rosemary Winters",
+   "color": "#D2691E",
+   "path": [
+    "f8948d5c88",
+    "ed634227bd",
+    "13e2abb283",
+    "f0bda96c54",
+    "a9a041acb6"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "Ethan and Mia's daughter, born with powers she didn't ask for.\n\nFirst appearance: Resident Evil Village (2021)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "e954e71c32"
+  },
+  {
+   "name": "Victor Gideon",
+   "color": "#3A7BC8",
+   "path": [
+    "43bc22dec9",
+    "4f2579bcd4",
+    "5e9d0f236f",
+    "a052499219"
+   ],
+   "shown": false,
+   "death": "a052499219",
+   "notes": "The former Umbrella scientist who abducts Grace.\n\nFirst appearance: Resident Evil Requiem (2026)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "26d75c011b"
+  },
+  {
+   "name": "Zeno",
+   "color": "#8E9B1F",
+   "path": [
+    "4f2579bcd4",
+    "5e9d0f236f",
+    "a052499219"
+   ],
+   "shown": false,
+   "death": "a052499219",
+   "notes": "He wants Elpis, and thinks he knows what it is.\n\nFirst appearance: Resident Evil Requiem (2026)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "3a16647dad"
+  },
+  {
+   "name": "Emily",
+   "color": "#B23A77",
+   "path": [
+    "4f2579bcd4",
+    "8921951979"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "A blind girl Grace finds at Rhodes Hill.\n\nFirst appearance: Resident Evil Requiem (2026)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "e0f560e8e3"
+  },
+  {
+   "name": "Lucia",
+   "color": "#149174",
+   "path": [
+    "c4786f7a1d"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "An orphan on the Starlight who can sense the creature on board.\n\nFirst appearance: Resident Evil Gaiden (2001)",
+   "base": null,
+   "home": null,
+   "auto_name": true,
+   "id": "89974d74d1"
+  },
+  {
+   "name": "Jill Valentine (The remakes)",
+   "color": "#3A7BC8",
+   "path": [
+    "365c902524",
+    "257a58d877"
+   ],
+   "shown": true,
+   "death": null,
+   "notes": "",
+   "base": "a5d45c0cf4",
+   "home": "32d96e876e",
+   "auto_name": true,
+   "id": "6969f0f96d"
+  },
+  {
+   "name": "Carlos Oliveira (The remakes)",
+   "color": "#D2691E",
+   "path": [
+    "365c902524",
+    "257a58d877"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "",
+   "base": "06270cdf45",
+   "home": "32d96e876e",
+   "auto_name": true,
+   "id": "e12ee48548"
+  },
+  {
+   "name": "Nicholai Ginovaef (The remakes)",
+   "color": "#3A7BC8",
+   "path": [
+    "365c902524",
+    "257a58d877"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "",
+   "base": "185d0e703d",
+   "home": "32d96e876e",
+   "auto_name": true,
+   "id": "be41749a87"
+  },
+  {
+   "name": "Leon S. Kennedy (The remakes)",
+   "color": "#8E9B1F",
+   "path": [
+    "c3a8d118bc",
+    "efa1930f10"
+   ],
+   "shown": true,
+   "death": null,
+   "notes": "",
+   "base": "52a5096159",
+   "home": "32d96e876e",
+   "auto_name": true,
+   "id": "5907415dca"
+  },
+  {
+   "name": "Claire Redfield (The remakes)",
+   "color": "#B23A77",
+   "path": [
+    "c3a8d118bc"
+   ],
+   "shown": true,
+   "death": null,
+   "notes": "",
+   "base": "d3d5d38b20",
+   "home": "32d96e876e",
+   "auto_name": true,
+   "id": "c38c30b46d"
+  },
+  {
+   "name": "Ada Wong (The remakes)",
+   "color": "#149174",
+   "path": [
+    "c3a8d118bc",
+    "efa1930f10"
+   ],
+   "shown": true,
+   "death": null,
+   "notes": "",
+   "base": "fe2e09c396",
+   "home": "32d96e876e",
+   "auto_name": true,
+   "id": "413eb852bd"
+  },
+  {
+   "name": "Sherry Birkin (The remakes)",
+   "color": "#D2691E",
+   "path": [
+    "c3a8d118bc"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "",
+   "base": "68c00cf826",
+   "home": "32d96e876e",
+   "auto_name": true,
+   "id": "0c3238c963"
+  },
+  {
+   "name": "William Birkin (The remakes)",
+   "color": "#A0522D",
+   "path": [
+    "c3a8d118bc"
+   ],
+   "shown": false,
+   "death": "c3a8d118bc",
+   "notes": "",
+   "base": "99ef894e7f",
+   "home": "32d96e876e",
+   "auto_name": true,
+   "id": "a295c90520"
+  },
+  {
+   "name": "Annette Birkin (The remakes)",
+   "color": "#4F6D7A",
+   "path": [
+    "c3a8d118bc"
+   ],
+   "shown": false,
+   "death": "c3a8d118bc",
+   "notes": "",
+   "base": "28168c96d7",
+   "home": "32d96e876e",
+   "auto_name": true,
+   "id": "20d8452146"
+  },
+  {
+   "name": "Ashley Graham (The remakes)",
+   "color": "#D2691E",
+   "path": [
+    "efa1930f10"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "",
+   "base": "55f0eafe30",
+   "home": "32d96e876e",
+   "auto_name": true,
+   "id": "dbcad4bc4b"
+  },
+  {
+   "name": "Luis Serra (The remakes)",
+   "color": "#3A7BC8",
+   "path": [
+    "efa1930f10"
+   ],
+   "shown": false,
+   "death": "efa1930f10",
+   "notes": "",
+   "base": "9761adc622",
+   "home": "32d96e876e",
+   "auto_name": true,
+   "id": "2242c86884"
+  },
+  {
+   "name": "Jack Krauser (The remakes)",
+   "color": "#7D5BBE",
+   "path": [
+    "efa1930f10"
+   ],
+   "shown": false,
+   "death": "efa1930f10",
+   "notes": "",
+   "base": "afb5fdcf80",
+   "home": "32d96e876e",
+   "auto_name": true,
+   "id": "de1b41f09b"
+  },
+  {
+   "name": "Osmund Saddler (The remakes)",
+   "color": "#8E9B1F",
+   "path": [
+    "efa1930f10"
+   ],
+   "shown": false,
+   "death": "efa1930f10",
+   "notes": "",
+   "base": "5b45c48eb5",
+   "home": "32d96e876e",
+   "auto_name": true,
+   "id": "4383aef73f"
+  },
+  {
+   "name": "Leon S. Kennedy (Operation Raccoon City)",
+   "color": "#8E9B1F",
+   "path": [
+    "af85d467cc"
+   ],
+   "shown": true,
+   "death": null,
+   "notes": "",
+   "base": "52a5096159",
+   "home": "ba76ae0d7e",
+   "auto_name": true,
+   "id": "50aa867d97"
+  },
+  {
+   "name": "Claire Redfield (Operation Raccoon City)",
+   "color": "#B23A77",
+   "path": [
+    "af85d467cc"
+   ],
+   "shown": true,
+   "death": null,
+   "notes": "",
+   "base": "d3d5d38b20",
+   "home": "ba76ae0d7e",
+   "auto_name": true,
+   "id": "7ba6e57fe9"
+  },
+  {
+   "name": "Sherry Birkin (Operation Raccoon City)",
+   "color": "#D2691E",
+   "path": [
+    "af85d467cc"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "",
+   "base": "68c00cf826",
+   "home": "ba76ae0d7e",
+   "auto_name": true,
+   "id": "47fe47094b"
+  },
+  {
+   "name": "HUNK (Operation Raccoon City)",
+   "color": "#B23A77",
+   "path": [
+    "af85d467cc"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "",
+   "base": "6ab0ae9c29",
+   "home": "ba76ae0d7e",
+   "auto_name": true,
+   "id": "edfbec9559"
+  },
+  {
+   "name": "William Birkin (Operation Raccoon City)",
+   "color": "#A0522D",
+   "path": [
+    "af85d467cc"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "",
+   "base": "99ef894e7f",
+   "home": "ba76ae0d7e",
+   "auto_name": true,
+   "id": "d5c02906a4"
+  },
+  {
+   "name": "Annette Birkin (Resistance)",
+   "color": "#4F6D7A",
+   "path": [
+    "1d284ac669"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "",
+   "base": "28168c96d7",
+   "home": "78ec41bfa7",
+   "auto_name": true,
+   "id": "00607c4006"
+  },
+  {
+   "name": "Nicholai Ginovaef (Resistance)",
+   "color": "#3A7BC8",
+   "path": [
+    "1d284ac669"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "",
+   "base": "185d0e703d",
+   "home": "78ec41bfa7",
+   "auto_name": true,
+   "id": "34806d9108"
+  },
+  {
+   "name": "Oswell E. Spencer (Resistance)",
+   "color": "#149174",
+   "path": [
+    "1d284ac669"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "",
+   "base": "a9b1e53acf",
+   "home": "78ec41bfa7",
+   "auto_name": true,
+   "id": "b2fab47640"
+  },
+  {
+   "name": "Leon S. Kennedy (Survival Unit)",
+   "color": "#8E9B1F",
+   "path": [
+    "a5b7696f29"
+   ],
+   "shown": true,
+   "death": null,
+   "notes": "",
+   "base": "52a5096159",
+   "home": "1514a07fbe",
+   "auto_name": true,
+   "id": "d532909779"
+  },
+  {
+   "name": "Claire Redfield (Survival Unit)",
+   "color": "#B23A77",
+   "path": [
+    "a5b7696f29"
+   ],
+   "shown": true,
+   "death": null,
+   "notes": "",
+   "base": "d3d5d38b20",
+   "home": "1514a07fbe",
+   "auto_name": true,
+   "id": "d9f31fca64"
+  },
+  {
+   "name": "Jill Valentine (Survival Unit)",
+   "color": "#3A7BC8",
+   "path": [
+    "a5b7696f29"
+   ],
+   "shown": true,
+   "death": null,
+   "notes": "",
+   "base": "a5d45c0cf4",
+   "home": "1514a07fbe",
+   "auto_name": true,
+   "id": "310e1cc88e"
+  },
+  {
+   "name": "Leon S. Kennedy (Gaiden)",
+   "color": "#8E9B1F",
+   "path": [
+    "c4786f7a1d"
+   ],
+   "shown": true,
+   "death": null,
+   "notes": "",
+   "base": "52a5096159",
+   "home": "2af525c42f",
+   "auto_name": true,
+   "id": "1a6020b7e2"
+  },
+  {
+   "name": "Barry Burton (Gaiden)",
+   "color": "#3A7BC8",
+   "path": [
+    "c4786f7a1d"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "",
+   "base": "a63dec403e",
+   "home": "2af525c42f",
+   "auto_name": true,
+   "id": "f0bc3aedbd"
+  },
+  {
+   "name": "Barry Burton (Revelations 2: bad ending)",
+   "color": "#3A7BC8",
+   "path": [
+    "a1b00ed6d2"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "",
+   "base": "a63dec403e",
+   "home": "02e8b309bc",
+   "auto_name": true,
+   "id": "dab6fd2154"
+  },
+  {
+   "name": "Natalia Korda (Revelations 2: bad ending)",
+   "color": "#3A7BC8",
+   "path": [
+    "a1b00ed6d2"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "",
+   "base": "ccd10f13cc",
+   "home": "02e8b309bc",
+   "auto_name": true,
+   "id": "1088504e07"
+  },
+  {
+   "name": "Alex Wesker (Revelations 2: bad ending)",
+   "color": "#8E9B1F",
+   "path": [
+    "a1b00ed6d2"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "",
+   "base": "32f87edbf0",
+   "home": "02e8b309bc",
+   "auto_name": true,
+   "id": "bc86fdd5f8"
+  },
+  {
+   "name": "Ethan Winters (Resident Evil 7: Ethan cures Zoe)",
+   "color": "#A0522D",
+   "path": [
+    "56080e9d64"
+   ],
+   "shown": true,
+   "death": null,
+   "notes": "",
+   "base": "78a004b2da",
+   "home": "69eb68a7d7",
+   "auto_name": true,
+   "id": "34625ba6c2"
+  },
+  {
+   "name": "Zoe Baker (Resident Evil 7: Ethan cures Zoe)",
+   "color": "#149174",
+   "path": [
+    "56080e9d64"
+   ],
+   "shown": false,
+   "death": "56080e9d64",
+   "notes": "",
+   "base": "d6a896b91e",
+   "home": "69eb68a7d7",
+   "auto_name": true,
+   "id": "d4ae81e81a"
+  },
+  {
+   "name": "Mia Winters (Resident Evil 7: Ethan cures Zoe)",
+   "color": "#D2691E",
+   "path": [
+    "56080e9d64"
+   ],
+   "shown": false,
+   "death": "56080e9d64",
+   "notes": "",
+   "base": "c074d8280f",
+   "home": "69eb68a7d7",
+   "auto_name": true,
+   "id": "a8d6725f92"
+  },
+  {
+   "name": "Eveline (Resident Evil 7: Ethan cures Zoe)",
+   "color": "#3A7BC8",
+   "path": [
+    "56080e9d64"
+   ],
+   "shown": false,
+   "death": "56080e9d64",
+   "notes": "",
+   "base": "55d142cb89",
+   "home": "69eb68a7d7",
+   "auto_name": true,
+   "id": "8cec666944"
+  },
+  {
+   "name": "Grace Ashcroft (Requiem: Elpis destroyed)",
+   "color": "#4F6D7A",
+   "path": [
+    "368c511752"
+   ],
+   "shown": true,
+   "death": null,
+   "notes": "",
+   "base": "cf6d0f332d",
+   "home": "d6474a0ae6",
+   "auto_name": true,
+   "id": "6944da8b1e"
+  },
+  {
+   "name": "Leon S. Kennedy (Requiem: Elpis destroyed)",
+   "color": "#8E9B1F",
+   "path": [
+    "368c511752"
+   ],
+   "shown": true,
+   "death": "368c511752",
+   "notes": "",
+   "base": "52a5096159",
+   "home": "d6474a0ae6",
+   "auto_name": true,
+   "id": "e9d06dbf8c"
+  },
+  {
+   "name": "Zeno (Requiem: Elpis destroyed)",
+   "color": "#8E9B1F",
+   "path": [
+    "368c511752"
+   ],
+   "shown": false,
+   "death": null,
+   "notes": "",
+   "base": "3a16647dad",
+   "home": "d6474a0ae6",
+   "auto_name": true,
+   "id": "613aedeba6"
+  }
+ ],
+ "links": [
+  {
+   "kind": "causes",
+   "source": "d3a9a0145b",
+   "target": "940cbba8df",
+   "travellers": [],
+   "notes": "",
+   "id": "9e616bb7a4"
+  },
+  {
+   "kind": "causes",
+   "source": "940cbba8df",
+   "target": "cad3f9c3b0",
+   "travellers": [],
+   "notes": "",
+   "id": "8fad23510d"
+  },
+  {
+   "kind": "causes",
+   "source": "a57a967f0d",
+   "target": "33a5f03c60",
+   "travellers": [],
+   "notes": "",
+   "id": "0a178f709c"
+  },
+  {
+   "kind": "causes",
+   "source": "80b21bb291",
+   "target": "a57a967f0d",
+   "travellers": [],
+   "notes": "",
+   "id": "ec47da7ef1"
+  },
+  {
+   "kind": "causes",
+   "source": "26e2289e11",
+   "target": "2907a96d99",
+   "travellers": [],
+   "notes": "",
+   "id": "6d74105a5f"
+  },
+  {
+   "kind": "causes",
+   "source": "ab6ae472da",
+   "target": "171355785c",
+   "travellers": [],
+   "notes": "",
+   "id": "e5f1f361d4"
+  },
+  {
+   "kind": "causes",
+   "source": "171355785c",
+   "target": "6d3317a4d3",
+   "travellers": [],
+   "notes": "",
+   "id": "93d61860ea"
+  },
+  {
+   "kind": "causes",
+   "source": "171355785c",
+   "target": "8b5956d519",
+   "travellers": [],
+   "notes": "",
+   "id": "74f20a0e65"
+  },
+  {
+   "kind": "causes",
+   "source": "0bf93b2663",
+   "target": "ce043d0ad4",
+   "travellers": [],
+   "notes": "",
+   "id": "df0fc92fb4"
+  },
+  {
+   "kind": "causes",
+   "source": "6d3317a4d3",
+   "target": "be281b7b01",
+   "travellers": [],
+   "notes": "",
+   "id": "93e269deb4"
+  },
+  {
+   "kind": "causes",
+   "source": "8b5956d519",
+   "target": "f50fb49618",
+   "travellers": [],
+   "notes": "",
+   "id": "cb0b0d3f3e"
+  },
+  {
+   "kind": "causes",
+   "source": "fd88375354",
+   "target": "0661c3af66",
+   "travellers": [],
+   "notes": "",
+   "id": "148e54d036"
+  },
+  {
+   "kind": "causes",
+   "source": "cb4f11423a",
+   "target": "2a26df4dcb",
+   "travellers": [],
+   "notes": "",
+   "id": "7e868398e9"
+  },
+  {
+   "kind": "causes",
+   "source": "fbbe259edf",
+   "target": "507d9230c5",
+   "travellers": [],
+   "notes": "",
+   "id": "ebdafc336e"
+  },
+  {
+   "kind": "causes",
+   "source": "b7c4778e5d",
+   "target": "76b047cc8e",
+   "travellers": [],
+   "notes": "",
+   "id": "1902ca8e78"
+  },
+  {
+   "kind": "causes",
+   "source": "350a6d9a46",
+   "target": "bb776bbb3d",
+   "travellers": [],
+   "notes": "",
+   "id": "7491ea82a3"
+  },
+  {
+   "kind": "causes",
+   "source": "cb52ec7178",
+   "target": "a3ba3cc050",
+   "travellers": [],
+   "notes": "",
+   "id": "64bcf07295"
+  },
+  {
+   "kind": "causes",
+   "source": "a3ba3cc050",
+   "target": "728708ba8f",
+   "travellers": [],
+   "notes": "",
+   "id": "c7d4de4ab5"
+  },
+  {
+   "kind": "causes",
+   "source": "fac2cbdfc3",
+   "target": "9949d4979d",
+   "travellers": [],
+   "notes": "",
+   "id": "2c442c4ca8"
+  },
+  {
+   "kind": "causes",
+   "source": "f8948d5c88",
+   "target": "ed634227bd",
+   "travellers": [],
+   "notes": "",
+   "id": "983c9d6f16"
+  },
+  {
+   "kind": "causes",
+   "source": "af4dd8a043",
+   "target": "43bc22dec9",
+   "travellers": [],
+   "notes": "",
+   "id": "b237a5958e"
+  },
+  {
+   "kind": "causes",
+   "source": "f0bda96c54",
+   "target": "a9a041acb6",
+   "travellers": [],
+   "notes": "",
+   "id": "b9f6f1b0e4"
+  },
+  {
+   "kind": "causes",
+   "source": "8b5956d519",
+   "target": "43bc22dec9",
+   "travellers": [],
+   "notes": "",
+   "id": "1207c504df"
+  },
+  {
+   "kind": "relates",
+   "source": "2907a96d99",
+   "target": "507d9230c5",
+   "travellers": [],
+   "notes": "Wesker's plan starts with the death he faked in the mansion.",
+   "id": "72c84cb1e0"
+  }
+ ],
+ "groups": [
+  {
+   "name": "S.T.A.R.S.",
+   "members": [
+    "eb0b3ffd60",
+    "a5d45c0cf4",
+    "a63dec403e",
+    "0ce9c6cae5",
+    "6bf01f5459",
+    "1f9d4ddd8f"
+   ],
+   "id": "74524c0568"
+  },
+  {
+   "name": "The Ashfords",
+   "members": [
+    "61c68987df",
+    "b3c59ece19"
+   ],
+   "id": "31792f18ee"
+  },
+  {
+   "name": "Umbrella",
+   "members": [
+    "a9b1e53acf",
+    "6a490e88dc",
+    "99ef894e7f",
+    "28168c96d7",
+    "6bf01f5459",
+    "a609c4b741",
+    "6ab0ae9c29"
+   ],
+   "id": "6697f7860a"
+  },
+  {
+   "name": "Outbreak survivors",
+   "members": [
+    "3e25165b45",
+    "7da0164d99",
+    "895f5c7091"
+   ],
+   "id": "b876a5ab12"
+  },
+  {
+   "name": "The Birkins",
+   "members": [
+    "99ef894e7f",
+    "28168c96d7",
+    "68c00cf826"
+   ],
+   "id": "72a91b92f9"
+  },
+  {
+   "name": "The Burtons",
+   "members": [
+    "a63dec403e",
+    "30aea20d04"
+   ],
+   "id": "bda166c9f6"
+  },
+  {
+   "name": "The Bakers",
+   "members": [
+    "b39b2a2a31",
+    "0553986633",
+    "42ebe5e1d7",
+    "d6a896b91e",
+    "1d5197a766"
+   ],
+   "id": "b8ab20d913"
+  },
+  {
+   "name": "The Winters",
+   "members": [
+    "78a004b2da",
+    "c074d8280f",
+    "e954e71c32"
+   ],
+   "id": "185cf5c3e4"
+  }
+ ],
+ "images": {},
+ "accepted": []
+}
